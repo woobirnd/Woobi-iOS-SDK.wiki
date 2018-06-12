@@ -1,5 +1,5 @@
-## Video interstitial ad  
-A single non rewarded video popup ad
+#### Woobi Vidget- Non Rewarded Video
+In WoobiVidget, It is possible to request non rewarded video ads
 
 ### General
 
