@@ -1,4 +1,3 @@
-## Creating your application
 
 Your application can be setup and approved by your dedicated account manager.  
 
