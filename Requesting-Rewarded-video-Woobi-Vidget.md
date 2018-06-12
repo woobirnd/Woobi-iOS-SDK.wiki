@@ -1,5 +1,5 @@
-## Woobi Vidget (Watch and earn)
-A single video popup ad
+## Woobi Vidget
+A single incentivized video ad.  
 
 ### General
 
