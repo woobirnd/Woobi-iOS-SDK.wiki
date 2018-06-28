@@ -23,7 +23,7 @@ The listener helps you get notifications by the methods below.
 ### Woobi Vidget API
 **There are 2 ways to integrate the Woobi Vidget:**  
 * getAndShow: This option lets you call "getAndShow"  to show the ad and show it immediately without caching.
-* get: Precache - When you call the "get" method, you receive an ad which is saved in the cache until you play it by calling the "show" method. The ad is saved for up to 12 hours or until the user closes the app. If the user closes the app, you will need to call the "get" method again.
+* get: Precache - When you call the "get" method, you receive an ad which is saved in the cache until you play it by calling the "show" method. The ad is saved for up to 90 minutes or until the user closes the app. If the user closes the app, you will need to call the "get" method again.
 
 **For getAndShow (option 1) please call:**  
 `+ (void) getAndShowVidgetWithViewController:(UIViewController*)parentViewController andAppId:(NSString*)appId andClientId:(NSString*)clientId andCustomParams:(NSString*)customParams andAnimationType:(WoobiAnimationType)animationType andOrientationMode:(VideoOrientation)orientationMode;`  
