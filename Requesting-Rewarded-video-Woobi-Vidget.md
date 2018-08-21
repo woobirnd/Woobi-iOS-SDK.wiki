@@ -20,6 +20,10 @@ The listener helps you get notifications by the methods below.
 `(void) onCloseVidget;`  
 `(void) vastReady;`  
 
+You can update the GDPR and Consent from the user by calling the method:  
+`[Woobi setGDPRState:<true/false> andConsent:<consent string>];`  
+The default value of GDPR is false and Consent ian s empty string.  
+
 ### Woobi Vidget API
 **There are 2 ways to integrate the Woobi Vidget:**  
 * getAndShow: This option lets you call "getAndShow"  to show the ad and show it immediately without caching.
