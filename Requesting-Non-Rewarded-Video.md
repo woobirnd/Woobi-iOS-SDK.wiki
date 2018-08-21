@@ -31,10 +31,10 @@ The default value of GDPR is false and Consent ian s empty string.
 * get: Precache - When you call the "get" method, you receive an ad which is saved in the cache until you play it by calling the "show" method. The ad is saved for up to 90 minutes or until the user closes the app. If the user closes the app, you will need to call the "get" method again.  
 
 **For getAndShow (option 1) please call:**  
-`+ (void) getAndShowWoobiNonIncentWithViewController:(UIViewController*)parentViewController andAppId:(NSString*)appId andClientId:(NSString*)clientId andCustomParams:(NSString*)customParams andAnimationType:(WoobiAnimationType)animationType andOrientationMode:(VideoOrientation)orientationMode;`  
+`+ (void) getAndShowWoobiNonIncentWithViewController:(UIViewController*)parentViewController andAppId:(NSString*)appId andClientId:(NSString*)clientId andCustomParams:(NSDictionary*)customParams andAnimationType:(WoobiAnimationType)animationType andOrientationMode:(VideoOrientation)orientationMode;`  
 
 **For get (option 2) please call:**  
-`+(void) getWoobiNonIncentWithViewController:(UIViewController*)parentViewController andAppId:(NSString*)appId andClientId:(NSString*)clientId andCustomParams:(NSString*)customParams andAnimationType:(WoobiAnimationType)animationType andOrientationMode:(VideoOrientation)orientationMode;`  
+`+(void) getWoobiNonIncentWithViewController:(UIViewController*)parentViewController andAppId:(NSString*)appId andClientId:(NSString*)clientId andCustomParams:(NSDictionary*)customParams andAnimationType:(WoobiAnimationType)animationType andOrientationMode:(VideoOrientation)orientationMode;`  
 
 You can use the "get" method in order to know if there is an ad available and call the "show" function to show the cached ad later as mentioned above.  
 
@@ -43,14 +43,14 @@ For show (option 2) please call:
 
 ### Example for option 1:
 **Objective C:**  
-`[Woobi getAndShowWoobiNonIncentWithViewController:self andAppId:@"your app id" andClientId:@"your client id" andCustomParams:@"" andAnimationType:_WOOBI_DEFAULT andOrientationMode:DEFAULT];`  
+`[Woobi getAndShowWoobiNonIncentWithViewController:self andAppId:@"your app id" andClientId:@"your client id" andCustomParams:nil andAnimationType:_WOOBI_DEFAULT andOrientationMode:DEFAULT];`  
 
 **Swift:**  
 `Woobi.getAndShowWoobiNonIncentWithViewController(with: viewController, andAppId: "your app id", andClientId: "your client id", andCustomParams: nil, andAnimationType: .WOOBI_DEFAULT, andOrientationMode: .DEFAULT)`  
 
 ### Example for option 2:
 **Get Method:**  
-`[Woobi getWoobiNonIncentWithViewController:self andAppId:@"your app id" andClientId:@"your client id" andCustomParams:@"" andAnimationType:_WOOBI_DEFAULT andOrientationMode:LANDSCAPE];`  
+`[Woobi getWoobiNonIncentWithViewController:self andAppId:@"your app id" andClientId:@"your client id" andCustomParams:nil andAnimationType:_WOOBI_DEFAULT andOrientationMode:LANDSCAPE];`  
 When the ad is ready, you get a callback to vastReady method, so you need to make sure that you listen to the listener.  
 
 **Show Method:**  
@@ -60,7 +60,7 @@ This method will play the ad on your screen.
 **To present the Interstitial Video "Non-Incent" ad, the following API should be activated:**
 * appId (required): The application id as provided in Woobi management system.
 * clientId: the unique user id. not required, we will generate if it's empty or nil.
-* customParams: Parameters that Woobi passes to an external server. This can be null if no parameters added.  
+* customParams: Parameters as NSDictionary that Woobi passes to the RTB server. This can be nil if no parameters added.  
 
 **AnimationType** - choose animation type, possible values:
 * _WOOBI_DEFAULT (_WOOBI_SCALE)
