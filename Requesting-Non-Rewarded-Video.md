@@ -20,6 +20,10 @@ The listener helps you get notifications by the methods below.
 `(void) onClosePopup;`  
 `(void) vastReady;`  
 
+You can update the GDPR and Consent from the user by calling the method:  
+`[Woobi setGDPRState:<true/false> andConsent:<consent string>];`  
+The default value of GDPR is false and Consent ian s empty string.  
+
 ### Woobi Video Interstitial API
 
 **There are 2 ways to integrate the Woobi Video Interstitial:**  
